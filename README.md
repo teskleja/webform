@@ -1,6 +1,8 @@
 Cara automate ke google sheets
 Gunakan ini:
-function doPost(e) {
+
+
+"function doPost(e) {
   try {
     const sheet = SpreadsheetApp.getActiveSpreadsheet().getActiveSheet();
     const data = JSON.parse(e.postData.contents);
@@ -21,11 +23,9 @@ function doPost(e) {
       .createTextOutput(JSON.stringify({ status: "error" }))
       .setMimeType(ContentService.MimeType.JSON);
   }
-}
-
+}"
 
 Klik:
-
 Deploy → New Deployment
 Type: Web App
 Settingnya:
